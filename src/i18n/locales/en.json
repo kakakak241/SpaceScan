@@ -1,0 +1,143 @@
+{
+  "app": {
+    "title": "SpaceScan",
+    "tagline": "Understand your disk. Clean with care."
+  },
+  "nav": {
+    "tree": "Tree",
+    "map": "Map",
+    "types": "File types",
+    "top": "Largest",
+    "duplicates": "Duplicates"
+  },
+  "scan": {
+    "selectDrive": "Select drive",
+    "selectFolder": "Choose folder…",
+    "scanDrive": "Scan {{drive}}",
+    "scanPath": "Scan",
+    "cancel": "Cancel scan",
+    "useMft": "Fast NTFS scan (admin)",
+    "mftHint": "Run as administrator for faster NTFS scanning.",
+    "includeHidden": "Include hidden/system (Pro)",
+    "progress": "Scanning…",
+    "files": "Files",
+    "folders": "Folders",
+    "data": "Data found",
+    "speed": "Speed",
+    "errors": "Access errors",
+    "engine": "Engine",
+    "empty": "Pick a drive or folder to see what's using space.",
+    "complete": "Scan complete"
+  },
+  "mode": {
+    "simple": "Simple",
+    "pro": "Professional"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "inspector": {
+    "title": "Details",
+    "path": "Path",
+    "size": "Size",
+    "allocated": "Allocated",
+    "files": "Files",
+    "risk": "Safety",
+    "action": "Suggested action",
+    "disclaimer": "Recommendations are guidance only. Always review before deleting.",
+    "openExplorer": "Show in Explorer",
+    "copyPath": "Copy path",
+    "openTerminal": "Open terminal here",
+    "delete": "Move to Recycle Bin",
+    "nothingSelected": "Select a folder or file to see details and recommendations."
+  },
+  "delete": {
+    "title": "Confirm deletion",
+    "message": "These items will be moved to the Recycle Bin:",
+    "permanentWarning": "Permanent delete cannot be undone.",
+    "restoreHint": "Consider creating a Windows restore point before large cleanups.",
+    "confirm": "Move to Recycle Bin",
+    "cancel": "Cancel",
+    "blocked": "This path is protected. Enable Professional mode to override (still risky)."
+  },
+  "duplicates": {
+    "start": "Find duplicates",
+    "scanning": "Hashing files…",
+    "groups": "Duplicate groups",
+    "reclaimable": "Reclaimable",
+    "minSize": "Min file size (MB)",
+    "empty": "Run a scan first, then search for duplicate files."
+  },
+  "export": {
+    "button": "Export report",
+    "json": "Export JSON",
+    "csv": "Export CSV"
+  },
+  "privacy": {
+    "local": "All analysis stays on your PC. No file lists are sent online."
+  },
+  "rec": {
+    "windows": {
+      "title": "Windows system folder",
+      "body": "Core operating system files. Deleting can break Windows."
+    },
+    "program_files": {
+      "title": "Installed programs",
+      "body": "Applications live here. Use Settings → Apps to uninstall safely."
+    },
+    "system32": {
+      "title": "Critical system binaries",
+      "body": "Required for Windows to run. Do not delete manually."
+    },
+    "personal": {
+      "title": "Personal documents",
+      "body": "May contain photos, work files, or backups you still need."
+    },
+    "temp": {
+      "title": "Temporary files",
+      "body": "Often safe to clear after closing apps. Some installers may need them until finished."
+    },
+    "cache": {
+      "title": "Cache data",
+      "body": "Apps rebuild caches. Usually safe to review, but apps may re-download data."
+    },
+    "node_modules": {
+      "title": "Developer dependencies",
+      "body": "Can be restored with your package manager (npm, etc.)."
+    },
+    "installers": {
+      "title": "Installer or archive",
+      "body": "May be needed to reinstall software. Review before deleting."
+    },
+    "media": {
+      "title": "Large media or archive",
+      "body": "Often personal videos or backups. Confirm you have another copy."
+    },
+    "folder_unknown": {
+      "title": "Folder — review manually",
+      "body": "We don't recognize this folder. Check contents before deleting."
+    },
+    "file_unknown": {
+      "title": "File — review manually",
+      "body": "Unknown file type or location. Open it or check origin first."
+    },
+    "action": {
+      "do_not_touch": "Do not delete",
+      "uninstall_instead": "Uninstall via Settings instead",
+      "review_manually": "Review manually",
+      "review_temp": "Review temp files",
+      "review_cache": "Review cache",
+      "reinstall_possible": "Safe to remove if you can reinstall deps"
+    }
+  },
+  "tier": {
+    "safe_to_review": "Safe to review",
+    "usually_safe": "Usually safe",
+    "be_careful": "Be careful",
+    "do_not_delete": "Do not delete",
+    "system_protected": "System protected",
+    "unknown": "Unknown"
+  }
+}
